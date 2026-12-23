@@ -7,4 +7,5 @@ My research interests lie in Reinforcement Learning Theory, LLM Agent System. I 
 
 ## Contact
 - 📫 How to reach me : tongxi_wang@seu.edu.cn
-- Google Scholar: [(link)](https://scholar.google.com/citations?user=IJX5_8EAAAAj)
+- Google Scholar: [link](https://scholar.google.com/citations?user=IJX5_8EAAAAj)
+- Personal Homepage: [link](https://wtxwns.github.io)
